@@ -1,0 +1,883 @@
+2026-01-21 12:49:14,245 - main - INFO - Memory Reel API started!
+2026-01-21 12:51:00,401 - main - INFO - Memory Reel API started!
+2026-01-21 12:58:37,333 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclipped'"}
+2026-01-21 12:59:17,167 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclipped'"}
+2026-01-21 13:06:00,885 - main - INFO - Memory Reel API started!
+2026-01-21 13:07:15,827 - main - INFO - Memory Reel API started!
+2026-01-21 13:11:35,961 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclipped'"}
+2026-01-21 13:12:15,181 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclipped'"}
+2026-01-21 13:16:30,068 - main - INFO - Memory Reel API started!
+2026-01-21 13:18:23,772 - main - INFO - Memory Reel API started!
+2026-01-21 13:22:30,666 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclip'"}
+2026-01-21 13:22:58,258 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclip'"}
+2026-01-21 13:25:19,160 - main - INFO - Memory Reel API started!
+2026-01-21 13:25:49,647 - main - INFO - Memory Reel API started!
+2026-01-21 13:26:55,522 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'AudioFileClip' object has no attribute 'with_volume_scaled'"}
+2026-01-21 13:27:47,218 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'AudioFileClip' object has no attribute 'with_volume_scaled'"}
+2026-01-21 13:30:50,003 - main - INFO - Memory Reel API started!
+2026-01-21 13:32:14,939 - main - INFO - Memory Reel API started!
+2026-01-21 13:32:27,462 - main - INFO - Memory Reel API started!
+2026-01-21 13:32:55,877 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "got an unexpected keyword argument 'verbose'"}
+2026-01-21 13:35:25,804 - main - INFO - Memory Reel API started!
+2026-01-21 13:39:03,565 - main - INFO - Memory Reel API started!
+2026-01-21 14:23:33,528 - main - INFO - Memory Reel API started!
+2026-01-21 14:25:24,613 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclipped'"}
+2026-01-21 14:25:57,267 - main - INFO - Montage generation completed: {'status': 'failed', 'error': "'VideoFileClip' object has no attribute 'subclipped'"}
+2026-01-21 14:32:04,282 - main - INFO - Memory Reel API started!
+2026-01-21 14:32:17,173 - main - INFO - Memory Reel API started!
+2026-01-21 14:33:32,917 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_143311_81ec0035.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_143311_81ec0035.mp4', 'duration': 4, 'file_size': 4226262, 'clip_count': 1}
+2026-01-21 14:34:44,429 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_143403_ebb69ad6.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_143403_ebb69ad6.mp4', 'duration': 6, 'file_size': 7033120, 'clip_count': 2}
+2026-01-21 14:36:38,878 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_143543_a2a9d51e.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_143543_a2a9d51e.mp4', 'duration': 9, 'file_size': 8367635, 'clip_count': 3}
+2026-01-21 14:38:44,529 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_143826_b6a151d3.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_143826_b6a151d3.mp4', 'duration': 4, 'file_size': 4226262, 'clip_count': 1}
+2026-01-21 14:39:29,274 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_143907_3b995735.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_143907_3b995735.mp4', 'duration': 4, 'file_size': 4312387, 'clip_count': 2}
+2026-01-21 20:46:23,325 - main - INFO - Memory Reel API started!
+2026-01-21 20:48:11,329 - main - INFO - Memory Reel API started!
+2026-01-21 20:50:52,777 - main - INFO - Memory Reel API started!
+2026-01-21 20:57:35,031 - main - INFO - Memory Reel API started!
+2026-01-21 21:03:10,919 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_210300_38cae371.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_210300_38cae371.mp4', 'duration': 4, 'file_size': 3990911, 'clip_count': 1}
+2026-01-21 21:05:22,490 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_210504_75a2d2e8.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_210504_75a2d2e8.mp4', 'duration': 6, 'file_size': 6883926, 'clip_count': 2}
+2026-01-21 21:31:36,117 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_213124_072b520b.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_213124_072b520b.mp4', 'duration': 4, 'file_size': 4080523, 'clip_count': 1}
+2026-01-21 21:32:36,422 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_213217_1cbc5598.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_213217_1cbc5598.mp4', 'duration': 6, 'file_size': 6917012, 'clip_count': 2}
+2026-01-21 21:38:06,777 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_213740_a83e2851.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_213740_a83e2851.mp4', 'duration': 9, 'file_size': 9409905, 'clip_count': 3}
+2026-01-21 21:48:07,755 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 00000153fe1bf680] moov atom not found\r\n[in#0 @ 00000153fe1bf2c0] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_17_week_5_6a245948_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-21 21:48:21,560 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 000002131e1ef680] moov atom not found\r\n[in#0 @ 000002131e1ef2c0] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_17_week_6_46f9c699_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-21 21:48:37,473 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 000002c3844ff680] moov atom not found\r\n[in#0 @ 000002c3844ff2c0] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_17_week_7_fbb5eba8_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-21 21:49:12,200 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 000001c97f0ff680] moov atom not found\r\n[in#0 @ 000001c97f0ff2c0] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_17_week_9_cc536e6c_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-21 21:49:29,830 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 00000226fb5cf680] moov atom not found\r\n[in#0 @ 00000226fb5cf2c0] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_17_week_10_67f0a3f5_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-21 21:50:18,256 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_214843_e1c4d431.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_214843_e1c4d431.mp4', 'duration': 19, 'file_size': 19078319, 'clip_count': 7}
+2026-01-21 21:51:40,495 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_214936_2104dea7.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_214936_2104dea7.mp4', 'duration': 26, 'file_size': 27031977, 'clip_count': 11}
+2026-01-21 21:51:42,515 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_214938_aedad850.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_214938_aedad850.mp4', 'duration': 26, 'file_size': 27031977, 'clip_count': 11}
+2026-01-21 22:01:40,203 - main - INFO - Memory Reel API started!
+2026-01-21 22:09:48,315 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_220939_612cf8fc.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_220939_612cf8fc.mp4', 'duration': 4, 'file_size': 4080523, 'clip_count': 1}
+2026-01-21 22:29:37,237 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_222926_3b29529f.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_222926_3b29529f.mp4', 'duration': 4, 'file_size': 3990911, 'clip_count': 1}
+2026-01-21 22:29:59,054 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260121_222943_ed32feca.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260121_222943_ed32feca.mp4', 'duration': 6, 'file_size': 7032248, 'clip_count': 2}
+2026-01-22 18:23:59,372 - main - INFO - Memory Reel API started!
+2026-01-22 18:30:07,375 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_182942_35aeedd2.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_182942_35aeedd2.mp4', 'duration': 6, 'file_size': 6631366, 'clip_count': 2}
+2026-01-22 18:30:17,314 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_182923_e039ccf6.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_182923_e039ccf6.mp4', 'duration': 6, 'file_size': 6605341, 'clip_count': 2}
+2026-01-22 18:31:40,821 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_183130_553ed829.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_183130_553ed829.mp4', 'duration': 4, 'file_size': 4080523, 'clip_count': 1}
+2026-01-22 18:32:11,139 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_183154_4f3dbe0b.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_183154_4f3dbe0b.mp4', 'duration': 6, 'file_size': 6631366, 'clip_count': 2}
+2026-01-22 18:37:56,375 - main - INFO - Memory Reel API started!
+2026-01-22 18:40:54,278 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0000027beb0c4200] moov atom not found\r\n[in#0 @ 0000027beb0c3e00] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_25_week_2_25fc7e80_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-22 18:41:31,727 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_184107_a60ff097.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_184107_a60ff097.mp4', 'duration': 6, 'file_size': 6631366, 'clip_count': 2}
+2026-01-22 18:44:56,156 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_184442_466d2d10.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_184442_466d2d10.mp4', 'duration': 4, 'file_size': 4080523, 'clip_count': 1}
+2026-01-22 18:45:20,968 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_184503_d28961ba.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_184503_d28961ba.mp4', 'duration': 6, 'file_size': 6631366, 'clip_count': 2}
+2026-01-22 18:47:46,887 - main - INFO - Montage generation completed: {'status': 'failed', 'error': 'Error passing `ffmpeg -i` command output:\n\n[mov,mp4,m4a,3gp,3g2,mj2 @ 00000232ea684200] moov atom not found\r\n[in#0 @ 00000232ea683e00] Error opening input: Invalid data found when processing input\r\nError opening input file C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\cache\\project_27_week_2_ed044939_processed.mp4.\r\nError opening input files: Invalid data found when processing input\r\n'}
+2026-01-22 18:48:14,717 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_184758_d281e9d3.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_184758_d281e9d3.mp4', 'duration': 6, 'file_size': 7032248, 'clip_count': 2}
+2026-01-22 18:50:52,672 - main - INFO - Memory Reel API started!
+2026-01-22 18:51:24,089 - main - INFO - Memory Reel API started!
+2026-01-22 18:58:02,024 - main - INFO - Memory Reel API started!
+2026-01-22 18:58:02,071 - watchfiles.main - INFO - 5 changes detected
+2026-01-22 18:58:25,190 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:25,543 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:25,900 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:26,258 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:26,616 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:26,967 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:27,332 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:27,686 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:28,041 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:28,399 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:28,765 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:29,124 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:29,481 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:29,843 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:30,204 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:30,560 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:30,916 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:31,271 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:31,626 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:31,983 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:32,353 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:32,708 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:33,072 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:33,444 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:33,805 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:34,173 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:34,539 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:34,891 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:35,254 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:35,616 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:35,977 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:36,333 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:36,699 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:37,065 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:37,423 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:37,788 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:38,148 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:38,514 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:38,876 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:39,251 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:39,615 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:39,967 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:40,320 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:40,684 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:41,043 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:41,396 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:41,755 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:42,120 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:42,486 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:42,850 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:43,212 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:43,570 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:43,921 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:44,289 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:44,656 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:45,023 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:45,379 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:45,734 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:46,096 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:46,451 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:46,807 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:47,165 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:47,518 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:47,881 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:48,237 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:48,603 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:48,974 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:49,327 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:49,689 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:50,057 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:50,416 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:50,774 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:51,127 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:51,483 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:51,843 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:52,211 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:52,568 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:52,922 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:53,289 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:53,679 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:54,044 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:54,409 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:54,765 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:55,124 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:55,489 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:55,846 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:56,208 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:56,568 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:56,941 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 18:58:57,308 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:57,660 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:58,019 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:58,379 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:58,735 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:59,089 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:59,453 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:58:59,817 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:00,169 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:00,528 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:00,893 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:01,257 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:01,617 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:01,979 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:02,340 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:02,694 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:03,054 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:03,412 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:03,773 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:04,135 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:04,495 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:04,860 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:05,223 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:05,578 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:05,934 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:06,286 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:06,649 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:07,004 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:07,361 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:07,730 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:08,089 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:08,452 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:08,809 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:09,190 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:09,558 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:09,912 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:10,272 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:10,624 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:10,981 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:11,396 - watchfiles.main - INFO - 6 changes detected
+2026-01-22 18:59:11,757 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:12,110 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:12,464 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:12,821 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 18:59:13,179 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:13,537 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:13,951 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 18:59:14,311 - watchfiles.main - INFO - 3 changes detected
+2026-01-22 18:59:14,674 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 18:59:15,034 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:15,392 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:15,753 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:16,108 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:16,463 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:16,831 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:17,190 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:17,548 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:17,900 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:18,262 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:18,620 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:18,976 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:19,335 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:19,694 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:20,047 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:20,406 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:20,765 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:21,127 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:21,484 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:21,844 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:22,203 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:22,566 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:22,929 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:23,291 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:23,647 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:24,007 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:24,363 - watchfiles.main - INFO - 5 changes detected
+2026-01-22 18:59:24,729 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:25,085 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:25,447 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:25,807 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 18:59:26,166 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:26,522 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 18:59:26,873 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:27,237 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:27,597 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:27,959 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:28,315 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:28,673 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:29,031 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:29,389 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:29,747 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:30,111 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 18:59:30,466 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:30,820 - watchfiles.main - INFO - 3 changes detected
+2026-01-22 18:59:31,177 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 18:59:31,541 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:31,896 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:32,261 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:32,614 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:32,976 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:33,334 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:33,699 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:34,064 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:34,428 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:34,779 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:35,139 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:35,499 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:35,853 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:36,220 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:36,579 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:36,943 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:37,301 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:37,655 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:38,012 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:38,364 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:38,720 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:39,080 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:39,447 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:39,810 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:40,176 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:40,531 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:40,898 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:41,260 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:41,616 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:41,982 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:42,346 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:42,703 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:43,056 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:43,408 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:43,759 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:43,877 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_185912_0954eb06.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_185912_0954eb06.mp4', 'duration': 4, 'file_size': 3760282, 'clip_count': 1}
+2026-01-22 18:59:44,116 - watchfiles.main - INFO - 5 changes detected
+2026-01-22 18:59:44,472 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:44,829 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:45,184 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:45,549 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:45,912 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:46,266 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:46,625 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:46,990 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:47,344 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:47,703 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:48,061 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:48,414 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:48,779 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:49,146 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:49,510 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:49,869 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:50,221 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:50,581 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:50,941 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:51,305 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:51,660 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:52,017 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:52,384 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:52,744 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:53,096 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:53,451 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:53,810 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:54,169 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:54,526 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:54,883 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:55,247 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:55,612 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:55,970 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:56,341 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:56,694 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:57,045 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:57,408 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:57,765 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:58,121 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:58,482 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:58,847 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:59,198 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:59,555 - watchfiles.main - INFO - 1 change detected
+2026-01-22 18:59:59,920 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:00,276 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:00,633 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:00,988 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:01,343 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:01,709 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:02,077 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:02,438 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:02,799 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:03,161 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:03,519 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:03,884 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:04,243 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:04,598 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:04,959 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:05,325 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:05,681 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:06,042 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:06,396 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:06,756 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:07,115 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:07,469 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:07,833 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:08,187 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:08,542 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:08,906 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:09,258 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:09,616 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:09,975 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:10,336 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:10,689 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:11,043 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:11,403 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:11,763 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:12,124 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:12,484 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:12,848 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:13,213 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:13,572 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:13,935 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:14,296 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:14,655 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:15,018 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:15,369 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:15,721 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:16,087 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:16,448 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:16,800 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:17,157 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:17,519 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:17,880 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:18,239 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:18,590 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:18,943 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:19,301 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:19,667 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:20,031 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:20,393 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:20,748 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:21,099 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:21,463 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:21,830 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:22,185 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:22,550 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:22,916 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:23,274 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:23,633 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:24,005 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:24,359 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:24,717 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:25,080 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:25,443 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:25,796 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:26,155 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:26,509 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:26,872 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:27,008 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_185926_30f98c69.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_185926_30f98c69.mp4', 'duration': 6, 'file_size': 6884550, 'clip_count': 2}
+2026-01-22 19:00:27,231 - watchfiles.main - INFO - 6 changes detected
+2026-01-22 19:00:27,591 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:27,951 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:28,303 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:28,664 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:29,020 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:29,384 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:29,746 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:30,112 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:30,469 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:30,832 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:31,199 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:31,560 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:31,913 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:32,269 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:32,628 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:32,983 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:33,344 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:33,705 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:34,071 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:34,429 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:34,786 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:35,142 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:35,505 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:35,860 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:36,216 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:36,583 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:36,941 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:37,296 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:37,654 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:38,007 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:38,362 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:38,715 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:39,077 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:39,439 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:39,795 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:40,159 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:40,512 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:40,870 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:41,227 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:41,594 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:41,953 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:42,314 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:42,673 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:43,034 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:43,391 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:43,756 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:44,122 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:44,484 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:44,838 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:45,204 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:45,570 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:45,928 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:46,295 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:46,652 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:47,013 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:47,373 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:47,735 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:48,097 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:48,459 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:48,815 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:49,175 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:49,532 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:49,895 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:50,250 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:50,610 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:50,973 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:51,332 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:51,688 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:52,052 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:52,416 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:52,779 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:53,153 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:53,520 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:53,872 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:54,231 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:54,586 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:54,942 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:55,303 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:55,656 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:56,017 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:56,371 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:56,737 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:57,092 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:57,449 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:57,807 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:58,170 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:58,529 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:58,899 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:59,254 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:59,615 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:00:59,981 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:00,346 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:00,706 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:01,057 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:01,415 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:01,779 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:02,132 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:02,497 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:02,856 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:03,219 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:03,577 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:03,940 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:04,298 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:04,650 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:05,017 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:05,375 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:05,736 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:06,095 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:06,450 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:06,814 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:07,171 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:07,534 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:07,887 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:08,249 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:08,613 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:08,975 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:09,328 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:09,687 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:10,046 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:10,407 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:10,765 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:11,129 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:11,494 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:11,849 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:12,210 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:12,569 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:12,930 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:13,283 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:13,649 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:14,010 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:14,375 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:14,732 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:15,094 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:15,450 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:15,808 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:16,172 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:16,524 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:16,891 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:17,249 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:17,605 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:17,966 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:18,321 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:18,682 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:19,040 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:19,399 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:19,756 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:20,116 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:20,475 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:20,830 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:21,192 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:21,547 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:21,907 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:22,258 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:22,612 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:22,968 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:23,325 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:23,683 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:24,039 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:24,394 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:24,761 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:25,125 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:25,482 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:25,841 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:26,196 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:26,549 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:26,904 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:27,263 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:27,618 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:27,971 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:28,337 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:28,690 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:29,047 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:29,406 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:29,766 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:30,127 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:30,486 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:30,838 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:31,201 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:31,559 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:31,918 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:32,272 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:32,630 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:32,988 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:33,348 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:33,713 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:34,070 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:34,428 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:34,780 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:35,140 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:35,496 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:35,858 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:36,217 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:36,576 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:36,931 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:37,291 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:37,648 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:38,014 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:38,371 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:38,738 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:39,101 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:39,456 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:39,814 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:40,187 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:40,541 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:40,894 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:41,262 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:41,628 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:41,987 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:42,345 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:42,709 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:43,066 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:43,421 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:43,786 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:44,137 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:44,489 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:44,848 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:45,205 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:45,564 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:45,921 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:46,279 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:46,640 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:46,995 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:47,362 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:47,716 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:48,074 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:48,431 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:48,796 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:49,151 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:49,512 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:49,864 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:50,228 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:50,591 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:50,961 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:51,317 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:51,677 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:52,030 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:52,389 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:52,757 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:53,117 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:53,476 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:53,840 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:54,201 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:54,563 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:54,921 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:55,282 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:55,645 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:56,006 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:56,370 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:56,728 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:57,084 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:57,450 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:57,805 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:58,169 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:58,534 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:58,892 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:59,254 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:59,606 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:01:59,971 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:00,322 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:00,677 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:01,037 - watchfiles.main - INFO - 6 changes detected
+2026-01-22 19:02:01,396 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:01,756 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 19:02:02,113 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 19:02:02,473 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:02,832 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:03,197 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:03,556 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:03,911 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:04,265 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:04,626 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:04,986 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:05,339 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:05,692 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 19:02:06,057 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:06,410 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:06,763 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:07,123 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:07,487 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:07,851 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:08,204 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:08,564 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:08,918 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:09,277 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:09,634 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:09,987 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:10,354 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:10,716 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:11,080 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:11,437 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:11,796 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:12,155 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:12,510 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:12,865 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:13,226 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:13,587 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:13,948 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:14,311 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:14,669 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:15,030 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:15,387 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:15,749 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:16,115 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:16,481 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:16,838 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:17,196 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:17,549 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:17,906 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:18,261 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:18,620 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:18,984 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:19,346 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:19,703 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:20,062 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:20,418 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:20,782 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:21,141 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:21,497 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:21,857 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:22,221 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:22,576 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:22,940 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:23,297 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:23,653 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:24,016 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:24,382 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:24,747 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:25,110 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:25,476 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:25,837 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:26,204 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:26,562 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:26,921 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:27,288 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:27,643 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:28,005 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:28,357 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:28,722 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:29,081 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:29,436 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:29,799 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:30,163 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:30,519 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:30,886 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:31,247 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:31,608 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:31,959 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:32,320 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:32,686 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:33,049 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:33,408 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:33,765 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:34,130 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:34,487 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:34,853 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:35,208 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:35,568 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:35,927 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:36,284 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:36,640 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:36,996 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:37,361 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:37,720 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:38,071 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:38,427 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:38,794 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:39,156 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:39,514 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:39,876 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:40,229 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:40,589 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:40,955 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:41,306 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:41,660 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:42,023 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:42,385 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:42,743 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:43,097 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:43,460 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:43,826 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:44,184 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:44,550 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:44,916 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:45,280 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:45,648 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:46,012 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:46,366 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:46,727 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:47,082 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:47,434 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:47,798 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:48,150 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:48,514 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:48,874 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:49,227 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:49,579 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:49,942 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:50,295 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:50,647 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:51,005 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:51,357 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:51,708 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:52,070 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:52,435 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:52,786 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:53,140 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:53,493 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:53,854 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:54,214 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:54,568 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:54,923 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:55,274 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:55,636 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:55,998 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:56,355 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:56,711 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:57,063 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:57,416 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:57,769 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:58,126 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:58,489 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:58,854 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:59,215 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:59,576 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:02:59,935 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:03:00,291 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:03:00,643 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:03:00,999 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:03:05,636 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_190201_565fe725.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_190201_565fe725.mp4', 'duration': 9, 'file_size': 9439374, 'clip_count': 3}
+2026-01-22 19:03:05,696 - main - INFO - Memory Reel API shutting down...
+2026-01-22 19:11:16,490 - main - INFO - Memory Reel API started!
+2026-01-22 19:11:20,175 - main - INFO - Memory Reel API shutting down...
+2026-01-22 19:20:24,422 - main - INFO - Memory Reel API started!
+2026-01-22 19:20:59,186 - watchfiles.main - INFO - 3 changes detected
+2026-01-22 19:21:23,373 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 19:21:24,338 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 19:21:24,750 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 19:21:25,868 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:26,231 - watchfiles.main - INFO - 2 changes detected
+2026-01-22 19:21:26,588 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:40,734 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 19:21:42,951 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:43,311 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:43,674 - watchfiles.main - INFO - 3 changes detected
+2026-01-22 19:21:47,520 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:47,933 - watchfiles.main - INFO - 3 changes detected
+2026-01-22 19:21:48,343 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:55,545 - watchfiles.main - INFO - 1 change detected
+2026-01-22 19:21:55,586 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_192124_704c29ed.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_192124_704c29ed.mp4', 'duration': 4, 'file_size': 3974393, 'clip_count': 1}
+2026-01-22 19:21:55,921 - watchfiles.main - INFO - 4 changes detected
+2026-01-22 19:22:42,770 - main - INFO - Montage generation completed: {'status': 'completed', 'filename': 'montage_20260122_192143_554bdf1a.mp4', 'file_path': 'C:\\Users\\gerau\\Documents\\Vibe coding projects\\Video app\\backend\\output\\montage_20260122_192143_554bdf1a.mp4', 'duration': 6, 'file_size': 6380399, 'clip_count': 2}
+2026-01-22 19:22:42,854 - watchfiles.main - INFO - 5 changes detected
+2026-01-22 19:26:18,199 - main - INFO - Memory Reel API shutting down...
+2026-01-22 20:31:43,027 - main - INFO - Memory Reel API started!
+2026-01-22 20:41:39,777 - main - INFO - Memory Reel API shutting down...
+2026-01-22 20:49:55,482 - main - INFO - Memory Reel API started!
+2026-01-22 20:49:55,482 - main - INFO - Memory Reel API started!
+2026-01-22 20:49:55,482 - main - INFO - Memory Reel API started!
+2026-01-22 20:50:23,531 - main - INFO - Memory Reel API shutting down...
+2026-01-22 20:51:30,179 - main - INFO - Memory Reel API shutting down...
+2026-01-22 20:53:06,602 - main - INFO - Memory Reel API started!
+2026-01-22 20:53:46,846 - main - INFO - Memory Reel API started!
+2026-01-22 21:05:48,846 - main - INFO - Memory Reel API started!
+2026-01-22 21:06:28,508 - main - INFO - Memory Reel API shutting down...
+2026-01-22 21:06:31,468 - main - INFO - Memory Reel API started!
+2026-01-22 21:06:36,838 - main - INFO - Memory Reel API shutting down...
+2026-01-22 21:06:39,771 - main - INFO - Memory Reel API started!
+2026-01-22 21:09:14,156 - main - INFO - Memory Reel API shutting down...
+2026-01-22 21:09:33,540 - main - INFO - Memory Reel API started!
+2026-01-22 21:16:52,288 - main - INFO - Memory Reel API shutting down...
+2026-01-22 21:16:58,834 - main - INFO - Memory Reel API started!
+2026-01-22 21:19:50,614 - main - INFO - Memory Reel API shutting down...

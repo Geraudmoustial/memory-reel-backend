@@ -1,0 +1,15 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+gunicorn==21.2.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+sqlalchemy==2.0.25
+moviepy==2.0.0.dev2
+opencv-python-headless==4.9.0.80
+numpy==1.26.3
+librosa==0.10.1
+python-jose[cryptography]==3.3.0
+supabase==2.3.0
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+watchfiles==0.21.0
